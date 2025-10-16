@@ -1,0 +1,348 @@
+.nav-item:hover .nav-link{
+    color:orange;
+}
+.nav-item{
+    margin:5px 5px;
+}
+.navbar-brand{
+    margin:5px 5px;
+}
+.navbar-brand:hover{
+    color: orange;
+}
+.inicio{
+    margin-top:60px;
+    padding:10px;
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+}
+
+.b-example-divider {
+    height: 3rem;
+    background-color: rgba(0, 0, 0, .1);
+    border: solid rgba(0, 0, 0, .15);
+    border-width: 1px 0;
+    box-shadow: inset 0 0.5em 1.5em rgba(0, 0, 0, 0.1), inset 0 0.125em 0.5em rgba(0, 0, 0, 0.15);
+}
+
+.mapa{
+    padding:15px 25px;
+    width: 400px;
+    height: 300px;
+}
+
+.footer{
+    background:white;
+}
+
+.btn-cancelarLogin{
+    float:right;
+    border:2px solid black;
+    border-radius: 6px;
+}
+.btn-login{
+    border:2px solid black;
+    border-radius: 6px;
+}
+.radio-register{
+    float:right;
+}
+
+.psswdLog{
+    outline: 0;
+    border-width: 0 0 2px;
+    border-color: black;
+}
+.nameLog{
+    outline: 0;
+    border-width: 0 0 2px;
+    border-color: black;
+}
+
+.i-redes{
+    padding:10px;
+    font-size: 20px;
+}
+
+.link-redes{
+    text-decoration: none;
+    color:black;
+    padding-left: 10px;
+    font-style:normal;
+    font-size: medium;
+}
+
+
+.fin{
+    margin-bottom:90px;
+}
+
+.login-div{
+    position:absolute;
+    top:35%;
+    right:35%;
+    border-style: solid;
+    border-radius: 8px;
+}
+
+.carrusel-img{
+    width: 700px;
+    height: 500px;
+}
+
+.carrusel-img{
+    width: 700px;
+    height: 500px;
+    padding:10px;
+    
+}
+
+.descripcion{
+    text-align: justify;
+}
+
+.titulo-prod{
+    font-weight: bold;
+}
+.prec-prod{
+    color:green;
+    text-decoration: none;
+}
+.producto{
+    height: 34rem;
+}
+
+.user-section{
+    background-color: #eee;
+    border-radius: 0.5rem 0.5rem 0 0;
+    margin-top:30px;
+}
+
+.icono-perfil{
+    width: 150px;
+}
+
+.quitar-carrito{
+    padding-left: 1rem;
+    color:red;
+}
+
+.cantProd{
+    appearance: none;
+    margin:0;
+    border-style: none;
+    width: 3rem;
+    text-align: center;
+    color:black;
+}
+
+.flechasCant{
+    cursor: pointer;
+}
+
+
+.infoBuy{
+    justify-content: space-between;
+    align-items: center;
+    display:flex;
+}
+
+.customCant{
+    border-style: solid;
+    border-width: 1px;
+    border-color: lightgray;
+    border-radius: 12px;
+    justify-content: space-between;
+    transition: 0.3;
+}
+
+.prod-agotado {
+    position: relative;
+    display: inline-block;
+}
+  
+.prod-agotado img {
+    opacity: 0.3;
+}
+.texto-prod-agotado {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: black; /* Color del texto */
+    font-size: 24px; /* Tamaño del texto */
+    font-weight: bold; /* Peso de la fuente */
+    padding: 10px 20px; /* Espacio alrededor del texto */
+}
+
+.form-registro{
+    min-width: 20rem;
+    max-width: 40rem;
+    align-items: center;
+}
+
+.form-buscarProd{
+    float:right;
+}
+
+.botonPedir{
+    padding: 5px;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-style: solid;
+    border-radius: 6px;
+    border-color: white;
+}
+
+.bodyResguardo {
+    font-family: sans-serif;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo oscuro */
+    background-size: cover;
+    background-position: center;
+    color: #000; /* Texto en negro */
+}
+
+.containerResguardo {
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo de la caja principal */
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 50px; /* Espacio superior */
+}
+.summaryResguardo {
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo de la tabla */
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: 300px;
+    overflow-y: auto; /* Barra de desplazamiento vertical */
+}
+.div-infoEnvioPedido{
+    justify-content: center;
+
+}
+.grupo-tablas{
+    display:flex;
+}
+.h1Resguardo{
+  text-align: center;
+  margin: 10px 0;
+  font-size: 24px; /* Tamaño de fuente aumentado */
+  color: #000; /* Texto en negro */
+}
+.coste-total-tramite {
+  text-align: right;
+  font-size: 20px; /* Tamaño de fuente grande para el costo total */
+  margin-top: 0px; /* Margen superior */
+  padding:10px;
+}
+#coste-total{
+    font-weight: bold;
+}
+.thResguardo, .tdResguardo{
+  padding: 15px; /* Aumento del relleno */
+}
+.thResguardo {
+  position: sticky;
+  top: 0;
+  background-color: #fff; /* Fondo de encabezado de tabla */
+  color: #000; /* Color de texto de encabezado de tabla */
+  font-weight: bold; /* Texto en negrita */
+}
+
+.trResguardo {
+  border-top: 1px solid #ccc;
+}
+.tdResguardo p {
+  margin: 5px 0;
+}
+.tableResguardo td:last-child {
+  font-weight: bold;
+  font-size: 16px; /* Tamaño de fuente aumentado */
+}
+.botones-tramite {
+  display: flex;
+  justify-content: space-between;
+  margin-top:3ex;
+  padding: 0 10px;
+}
+
+.alert-container {
+    width: 300px;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 100px; /* adjust this to move the div up or down */
+}
+  
+.alert-message {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+  
+.alert-button {
+    font-size: 18px;
+    padding: 5px 50px;
+    background-color: #2e63c6;
+    border-radius: 12px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.logout-div{
+    float:right;
+    font-size:15px;
+}
+.logout-a{
+    text-decoration: none;
+}
+
+.tarjeta-divFondo{
+    background-image: url("../img/bg_1.jpg");
+}
+
+.chipTarjeta{
+    width: 30px;
+}
+
+.visa{
+    width: 50px;
+}
+
+.titularTarjetaFont{
+    font-family: "Georgia", Times, serif;
+    font-size:15px;
+    margin-top: 10px;
+}
+
+.numeroTarjetaFont{
+    font-family: "Courier New", Times, serif;
+    font-size:20px;
+}
+
+.editarTarjeta{
+    display: inline;
+    size: 10px;
+}
+
+.CampoTarjeta:hover{
+    cursor:pointer;
+}
+
+.tablaMetodoPago{
+    display: none;
+}
+
+body > .skiptranslate{
+    display: none !important;
+}
+
+body{
+    position:static !important;
+}

@@ -1,0 +1,10 @@
+tienda\Logout.class
+tienda\ProductoBD.class
+tienda\RecogerCarrito.class
+tienda\Buscador.class
+tienda\Tramitacion.class
+tienda\UsuarioBD.class
+tienda\AccesoBD.class
+tienda\Producto.class
+tienda\Register.class
+tienda\Login.class
